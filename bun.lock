@@ -6,7 +6,7 @@
       "name": "@sudobility/raidr_cli",
       "dependencies": {
         "@sudobility/raidr_processor": "^0.1.14",
-        "@sudobility/raidr_types": "^0.1.31",
+        "@sudobility/raidr_types": "^0.1.32",
         "fflate": "~0.8.3",
         "hono": "~4.11.5",
         "playwright": "~1.64.1",
@@ -24,7 +24,7 @@
   "packages": {
     "@sudobility/raidr_processor": ["@sudobility/raidr_processor@0.1.14", "https://npm.pkg.github.com/download/@sudobility/raidr_processor/0.1.14/16ecde223ed389e282b4809766cc97c05f0f49ef", { "dependencies": { "fflate": "~0.8.3" } }, "sha512-z9TlYDAh1iFevD6yhIbeQPa+CjHtvaVQg/4I6FBmc5Jbv7PlbTA4UVy0ECD30BcPBMIwtSIpxTCeimXhSuPfuQ=="],
 
-    "@sudobility/raidr_types": ["@sudobility/raidr_types@0.1.31", "https://npm.pkg.github.com/download/@sudobility/raidr_types/0.1.31/43acd8db26f3e1b9fd45c545a6c4e73375236a61", { "peerDependencies": { "@sudobility/types": "^1.11.2", "zod": "^4.0.0" } }, "sha512-dsk6Qwk0FSCD2rUYtRcGuNVAZ7LmTpGlXom55bXAbzduM57YTdHKotebp1evcaui59665BJj/eF8ujKFDnfzOg=="],
+    "@sudobility/raidr_types": ["@sudobility/raidr_types@0.1.32", "https://npm.pkg.github.com/download/@sudobility/raidr_types/0.1.32/b5b93a100702bc952de89f42822c21ae5fdded7a", { "peerDependencies": { "@sudobility/types": "^1.11.2", "zod": "^4.0.0" } }, "sha512-1gpxGQxDXK2M4feJ1EPSxG6abc1q+7oJ9KmcRBxqIvwtMXmf/5Xv/MugzL1kL/pFGsDCwwoST4YbNE3ztXUpdQ=="],
 
     "@sudobility/types": ["@sudobility/types@1.11.2", "https://npm.pkg.github.com/download/@sudobility/types/1.11.2/d6d0b1809eaca31ef737646032cc431111b58a49", {}, "sha512-gg+bPtcOGNETDt9oNdjcn7R22EfFWmRxMOhj0ADwulBJ9tJ4NaMaXkrTtkWF+figSDZqmD9a9kodgOHseq8gsQ=="],
 
