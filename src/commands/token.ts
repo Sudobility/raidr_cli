@@ -1,6 +1,6 @@
 /**
  * `raidr token <apiHost>`: sign the user in to a site in a real
- * browser window on their own machine and save the site token for raidr's MCP
+ * browser window on their own machine and save the site token for raidr's UTCP
  * server, without anyone copying it out of DevTools.
  *
  * How the site sends its token (and which endpoints need it) comes from the
